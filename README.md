@@ -11,7 +11,7 @@
 ### 👨‍💻 About Me
 
 - 🎓 Currently studying **Biomedical Engineering** at **Cairo University** (Class of 2027)
-- 💼 Working on **Full-Stack Development**, **Mobile Apps**, and **Data Analytics**
+- 💼 Working on **Full-Stack Development**, **ML & Agentic AI**, and **Data Analytics**
 - 🚀 Passionate about creating **interactive web platforms** and **scalable backend services**
 - 🌱 Always learning and exploring new technologies in **Cloud**, **AI**, and **Data Visualization**
 - 📫 Reach out to me: **[yg.youssef.gamal16@gmail.com](mailto:yg.youssef.gamal16@gmail.com)**
