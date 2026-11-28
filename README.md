@@ -1,5 +1,3 @@
-
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Youssef!%20%F0%9F%91%8B&fontSize=50&fontAlignY=38&desc=Software%20Engineer%20%7C%20Data%20Analyst%20%7C%20Biomedical%20Engineer&descAlignY=55&descAlign=62" />
 
@@ -14,7 +12,7 @@
 - 💼 Working on **Full-Stack Development**, **ML & Agentic AI**, and **Data Analytics**
 - 🚀 Passionate about creating **interactive web platforms** and **scalable backend services**
 - 🌱 Always learning and exploring new technologies in **Cloud**, **AI**, and **Data Visualization**
-- 📫 Reach out to me: **[yg.youssef.gamal16@gmail.com](mailto:yg.youssef.gamal16@gmail.com)**
+- 📫 Reach out to me: **[gasnmu@icloud.com](mailto:gasnmu@icloud.com)**
 
 ---
 
@@ -22,7 +20,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,js,kotlin,react,nextjs,tailwind,nodejs,express,fastapi,django,react,flutter,postgresql,mongodb,supabase,linux,git&perline=9" />
+    <img src="https://skillicons.dev/icons?i=python,ts,js,kotlin,react,nextjs,tailwind,nodejs,express,fastapi,django,flutter,postgresql,mongodb,supabase,linux,git&perline=9" />
   </a>
 </p>
 
@@ -39,35 +37,21 @@
 
 ### 🏆 Highlighted Projects
 
-* **Pediatric Pulse:** Full-Stack Healthcare Platform with synchronized web and mobile apps.
-* **Image Processing Application:** Interactive web app for visual component mixing and corner detection.
-* **Data Analytics Dashboards:** Power BI dashboards for HR, ISP & E-Commerce analytics.
-* **QR Authentication System:** Secure touchless authentication system using UUIDs.
+* **[HepatoLens — Multi-Phase CT Focal Liver Lesion AI & Automated PRISMA Scoping Review](https://github.com/YoussefYoussefG/scoping-review)** — Dual-model LLM literature screening (kappa = 0.8374, N = 26 verified studies) and 4-phase CT classification pipeline (HH, HCC, ICC, LM).
+* **[CareCubs Clinic (Pediatric Clinic & Telehealth Platform)](https://github.com/YoussefYoussefG/CareCubs-Clinic)** — Full-stack pediatric healthcare platform & mobile app ([Live Demo](https://care-cubs-clinic.vercel.app/)).
+* **[SafeOR — Operating Room Safety & Quality Management System](https://github.com/YoussefYoussefG/OR-Safety-Management-System-Operating-Room-QMS)** — Clinical engineering OR safety compliance and QMS platform.
+* **[Next-Level BM — Business Management REST API](https://github.com/YoussefYoussefG/next-level-bm)** — Enterprise-grade TypeScript REST API for e-commerce and B2B operations.
+* **[Medical Image Studio](https://github.com/YoussefYoussefG/Medical-Image-Studio)** — Python medical image processing, filtering, and enhancement suite.
 
 ---
 
 ### 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/youssef-gamal123"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:yg.youssef.gamal16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/youssef-gamal123"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gasnmu@icloud.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
 </div>
-
-<!--
-**YoussefYoussefG/YoussefYoussefG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
