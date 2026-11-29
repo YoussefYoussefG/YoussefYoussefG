@@ -12,7 +12,7 @@
 - 💼 Working on **Full-Stack Development**, **ML & Agentic AI**, and **Data Analytics**
 - 🚀 Passionate about creating **interactive web platforms** and **scalable backend services**
 - 🌱 Always learning and exploring new technologies in **Cloud**, **AI**, and **Data Visualization**
-- 📫 Reach out to me: **[gasnmu@icloud.com](mailto:yg.youssef.gamal16@gmail.com)**
+- 📫 Reach out to me: **[yg.youssef.gamal16@gmail.com](mailto:yg.youssef.gamal16@gmail.com)**
 
 ---
 
